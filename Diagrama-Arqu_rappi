@@ -1,0 +1,189 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram id="G5n7QXDsgp-1gMxEEqUX" name="AWS-TDF-Network">
+    <mxGraphModel dx="2778" dy="1439" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-1" parent="1" style="swimlane;html=1;fillColor=#f5f5f5;fontSize=18;fontStyle=1;" value="AWS Organization" vertex="1">
+          <mxGeometry height="1400" width="2200" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-2" parent="hTtoLoSUK6s42dfSlH8E-1" style="swimlane;fillColor=#d5e8d4;" value="AWS Account 339712739997" vertex="1">
+          <mxGeometry height="700" width="900" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-3" parent="hTtoLoSUK6s42dfSlH8E-2" style="rounded=1;" value="VPC-lab-rpp-vulnscan-vpc&#xa;10.80.0.0/23" vertex="1">
+          <mxGeometry height="80" width="240" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-4" parent="hTtoLoSUK6s42dfSlH8E-2" style="rounded=1;" value="VPC-msapi-sharedservice&#xa;10.218.0.0/16" vertex="1">
+          <mxGeometry height="80" width="240" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-5" parent="hTtoLoSUK6s42dfSlH8E-2" style="rounded=1;" value="VPC-security-sharedservice&#xa;10.219.0.0/16" vertex="1">
+          <mxGeometry height="80" width="240" x="620" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-6" parent="hTtoLoSUK6s42dfSlH8E-2" style="rounded=1;" value="VPC-K8S-sharedservice-PROD&#xa;10.216.0.0/16" vertex="1">
+          <mxGeometry height="80" width="260" x="180" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-7" parent="hTtoLoSUK6s42dfSlH8E-2" style="rounded=1;" value="VPC-K8S-sharedservice-DEV&#xa;10.217.0.0/16" vertex="1">
+          <mxGeometry height="80" width="260" x="500" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-8" parent="hTtoLoSUK6s42dfSlH8E-1" style="swimlane;fillColor=#ffe6cc;" value="AWS Account 345885438949" vertex="1">
+          <mxGeometry height="300" width="500" x="1000" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-9" parent="hTtoLoSUK6s42dfSlH8E-8" style="rounded=1;" value="vpc-04ea2089e239b9c98" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-10" parent="hTtoLoSUK6s42dfSlH8E-8" style="rounded=1;" value="vpc-0c3ed6d9ba15060c5" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-11" parent="hTtoLoSUK6s42dfSlH8E-8" style="rounded=1;" value="vpc-0c402d37bcef99990" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-12" parent="hTtoLoSUK6s42dfSlH8E-8" style="rounded=1;" value="vpc-0526c0cd8595082a8" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-13" parent="hTtoLoSUK6s42dfSlH8E-1" style="swimlane;fillColor=#dae8fc;" value="AWS Account 542578261644" vertex="1">
+          <mxGeometry height="300" width="500" x="1000" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-14" parent="hTtoLoSUK6s42dfSlH8E-13" value="vpc-0ab179c06a2a694d6" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-15" parent="hTtoLoSUK6s42dfSlH8E-13" value="vpc-079af19ca4d430c50" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-16" parent="hTtoLoSUK6s42dfSlH8E-13" value="vpc-03a95a080cd9d5ca7" vertex="1">
+          <mxGeometry height="60" width="200" x="20" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-17" parent="hTtoLoSUK6s42dfSlH8E-13" value="vpc-044d0bf75e9af2795" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-18" parent="hTtoLoSUK6s42dfSlH8E-1" style="swimlane;fillColor=#f8cecc;" value="AWS Account 851725481028" vertex="1">
+          <mxGeometry height="180" width="420" x="1560" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-19" parent="hTtoLoSUK6s42dfSlH8E-18" value="vpc-01bfbca4a976315bc" vertex="1">
+          <mxGeometry height="60" width="250" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-20" parent="hTtoLoSUK6s42dfSlH8E-1" style="ellipse;fillColor=#9673A6;fontColor=#FFFFFF;" value="Transit Gateway&#xa;tgw-033805be8e921677c" vertex="1">
+          <mxGeometry height="140" width="240" x="980" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-21" parent="hTtoLoSUK6s42dfSlH8E-1" style="rounded=1;fillColor=#e1d5e7;" value="Direct Connect Gateway" vertex="1">
+          <mxGeometry height="90" width="340" x="930" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-22" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-4" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-23" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-5" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-24" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-6" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-25" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-7" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-26" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-9" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-27" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-10" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-28" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-11" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-29" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-12" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-30" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-14" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-31" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-15" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-32" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-16" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-33" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-17" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-34" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-19" target="hTtoLoSUK6s42dfSlH8E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTtoLoSUK6s42dfSlH8E-35" edge="1" parent="hTtoLoSUK6s42dfSlH8E-1" source="hTtoLoSUK6s42dfSlH8E-20" target="hTtoLoSUK6s42dfSlH8E-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="e8Iaz82DqHNlLP7mzcV-" name="rappid">
+    <mxGraphModel dx="1639" dy="849" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cN52dtOMhAchzQe58RpA-1" parent="1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" value="AWS Cloud" vertex="1">
+          <mxGeometry height="850" width="980" x="290" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cN52dtOMhAchzQe58RpA-2" parent="cN52dtOMhAchzQe58RpA-1" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_region;strokeColor=#00A4A6;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#147EBA;dashed=1;" value="Region" vertex="1">
+          <mxGeometry height="800" width="940" x="17" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-5" connectable="0" parent="cN52dtOMhAchzQe58RpA-2" style="group" value="" vertex="1">
+          <mxGeometry height="233" width="247" x="23" y="27" as="geometry" />
+        </mxCell>
+        <mxCell id="cN52dtOMhAchzQe58RpA-3" parent="xlsphRuXBYF5azrRx2pq-5" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center; white-space: nowrap;&quot;&gt;10.216.0.0/16&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="247" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="cN52dtOMhAchzQe58RpA-8" parent="cN52dtOMhAchzQe58RpA-3" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" value="Availability Zone" vertex="1">
+          <mxGeometry height="170" width="220" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-1" parent="xlsphRuXBYF5azrRx2pq-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;VPC-K8S-sharedservice-PROD&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="93.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-6" connectable="0" parent="cN52dtOMhAchzQe58RpA-2" style="group" value="" vertex="1">
+          <mxGeometry height="233" width="247" x="353" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-7" parent="xlsphRuXBYF5azrRx2pq-6" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center; white-space: nowrap;&quot;&gt;10.218.0.0/16&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="247" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-8" parent="xlsphRuXBYF5azrRx2pq-7" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" value="Availability Zone" vertex="1">
+          <mxGeometry height="170" width="220" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-9" parent="xlsphRuXBYF5azrRx2pq-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;VPC-msapi-sharedservice&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="93.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-10" connectable="0" parent="cN52dtOMhAchzQe58RpA-2" style="group" value="" vertex="1">
+          <mxGeometry height="233" width="247" x="663" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-11" parent="xlsphRuXBYF5azrRx2pq-10" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center; white-space: nowrap;&quot;&gt;10.219.0.0/16&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="247" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-12" parent="xlsphRuXBYF5azrRx2pq-11" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" value="Availability Zone" vertex="1">
+          <mxGeometry height="170" width="220" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-13" parent="xlsphRuXBYF5azrRx2pq-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;VPC-security-sharedservice&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="93.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-14" connectable="0" parent="cN52dtOMhAchzQe58RpA-2" style="group" value="" vertex="1">
+          <mxGeometry height="233" width="247" x="33" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-15" parent="xlsphRuXBYF5azrRx2pq-14" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center; white-space: nowrap;&quot;&gt;10.80.0.0/23&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="247" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-16" parent="xlsphRuXBYF5azrRx2pq-15" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" value="Availability Zone" vertex="1">
+          <mxGeometry height="170" width="220" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-17" parent="xlsphRuXBYF5azrRx2pq-14" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;VPC-lab-rpp-vulnscan-vpc&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="93.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-18" connectable="0" parent="cN52dtOMhAchzQe58RpA-2" style="group" value="" vertex="1">
+          <mxGeometry height="233" width="247" x="633" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-19" parent="xlsphRuXBYF5azrRx2pq-18" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_vpc2;strokeColor=#8C4FFF;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#AAB7B8;dashed=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: center; white-space: nowrap;&quot;&gt;10.217.0.0/16&lt;/span&gt;" vertex="1">
+          <mxGeometry height="210" width="247" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-20" parent="xlsphRuXBYF5azrRx2pq-19" style="fillColor=none;strokeColor=#147EBA;dashed=1;verticalAlign=top;fontStyle=0;fontColor=#147EBA;whiteSpace=wrap;html=1;" value="Availability Zone" vertex="1">
+          <mxGeometry height="170" width="220" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="xlsphRuXBYF5azrRx2pq-21" parent="xlsphRuXBYF5azrRx2pq-18" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;VPC-K8S-sharedservice-DEV&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="93.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
